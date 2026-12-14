@@ -13,7 +13,7 @@ An ESP32-based irrigation controller that monitors an analog soil-moisture senso
 
 ![Circuit diagram for the ESP32 soil-moisture pump-control project](Images/Circuit_Diagram.png)
 
-The wiring image is 850 × 440 pixels. Use it as a reference, and verify the relay contacts and power ratings against your actual module and pump.
+
 
 ## Features
 
